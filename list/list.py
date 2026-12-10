@@ -5,7 +5,7 @@
 
 
 # # 2.
-# names = ["Amit", "Rahul", "rahul", "Neha", "raj"]
+# names = ["Amit", "Rahul", "yash", "Neha", "raj"]
 # names[1] = "Karan"
 # print(names)
 

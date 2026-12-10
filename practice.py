@@ -153,11 +153,96 @@
 
 # def fun(first,*second,third):
 #     print(first,second,third)
-fun=(10,20,[30,40],50,60)
-fun[2][0]=20
-print(fun)
-print(fun.count(20))
-print(fun[2].count(20))
-# fun[2].append(40)
-fun.append(40)
-print(fun)
+# fun=(10,20,[30,40],50,60)
+# fun[2][0]=20
+# print(fun)
+# print(fun.count(20))
+# print(fun[2].count(20))
+# # fun[2].append(40)
+# fun.append(40)
+# print(fun)
+
+
+# colors = {"red", "blue", "green"}
+# print(colors)
+
+
+# fruits = {"apple", "pear"}
+# fruits.add("mango")
+# fruits.add("apple")
+# print(fruits)  # Contains apple, pear, and mango
+# fruits.update("bear")
+# print(fruits)
+
+
+# numbers = {10, 20, 30,"bear"}
+
+# numbers.remove("bear")
+# numbers.discard(99)  # No error, even though 99 is missing
+# numbers.pop()
+# numbers.clear()
+# numbers.update("bear")
+# print(numbers)       # {10, 30} (order may vary)
+
+# num=int(input("enter a number:"))
+# count=1
+# for i in range(3,num,2):
+#     flag=True
+#     if  i==3:
+#         count+=1
+#         print("no.:",i)
+#         continue
+#     else:
+#         for j in range(2,int(i**0.5)+1):
+#             if i%j==0:
+#                 flag=False
+#                 break
+#     if flag==True:
+#         count+=1
+#         print("no.:",i)
+# print("count:",count)
+
+
+
+
+
+# student = {True: 21, "city": "Pune"}
+# print(student[1])
+# print(student[True])
+# print(student["True"])
+# print(student.get(True))
+# print(student["True"])
+# print(student.get("True"))
+# print(student)
+
+
+# clash_dict = {
+#     True: "integer one",
+#     1: "boolean true"7
+# }
+
+# print(clash_dict) 
+# # Output: {1: 'boolean true'}
+
+
+student = {"name": "Mina", "age": 21, "city": "Pune",1:"one","1":"zero"}
+# student["age"] = 22
+# student[1] = "ones"
+# student["1"] = 22
+# student.update({"age": 23, "course": "Python","course":["html",{"marks":92}]})
+# student.update({"age": 23, "course": "Python"})
+# student["email"] = "mina@example.com"
+# age = student.pop("age")
+# del student["city"]
+# print(age)
+# print(student)
+
+# for key in student:
+#     print(key)
+# for value in student.values():
+#     print(value)
+
+# for key, value in student.items():
+#     print(key, value)
+# print(1 in student)                  # True: checks keys
+# print(21 in student.values())          # True: checks values
