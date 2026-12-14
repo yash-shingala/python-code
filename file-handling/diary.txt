@@ -1,0 +1,3 @@
+Day 1: Learned Python
+hello
+Day 2: Learned file handling
